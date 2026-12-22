@@ -6,7 +6,6 @@ import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
 import Footer from "../../../components/Footer";
 import { Suspense } from "react";
-import ContactBar from "@/app/components/ContactBar";
 import { useState } from "react";
 import Information from "@/app/components/information";
 import TourPlan from "@/app/components/tourplan";
